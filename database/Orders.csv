@@ -1,0 +1,5 @@
+order_id,customer_name,customer_email,product,order_date,expected_delivery,amount,order_status,tracking_id
+10255,Alex Demo,alex@example.com,Demo Jacket,2026-11-24,2026-11-29,49,delayed,TEST-NW10255
+10254,Taylor Demo,taylor@example.com,Demo Sneakers,2026-11-15,2026-11-20,85,refunded,TEST-NW10254
+10248,Alex Demo,alex@example.com,Demo Hoodie,2026-11-24,2026-12-03,55,shipped,TEST-NW10248
+10247,Jordan Demo,jordan@example.com,Demo T-shirt,2026-11-26,2026-12-01,25,processing,

@@ -1,0 +1,55 @@
+{
+  "type": "object",
+  "properties": {
+    "order_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "intent": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "shipping",
+        "refund",
+        "return",
+        "cancellation",
+        "product",
+        "payment",
+        "general",
+        "other"
+      ]
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "low",
+        "medium",
+        "high"
+      ]
+    },
+    "sentiment": {
+      "type": "string",
+      "enum": [
+        "positive",
+        "neutral",
+        "negative"
+      ]
+    },
+    "requires_human_review": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "order_id",
+    "intent",
+    "category",
+    "priority",
+    "sentiment",
+    "requires_human_review"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,14 @@
+# Credentials, exports and runtime data
+.env
+.env.*
+!.env.example
+credentials*.json
+*.pem
+*.key
+.n8n/
+node_modules/
+__pycache__/
+.DS_Store
+*.log
+private/
+raw-exports/

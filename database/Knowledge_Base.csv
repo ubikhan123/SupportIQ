@@ -1,0 +1,11 @@
+policy_id,category,policy_title,policy_content,is_active
+KB001,shipping,Standard delivery,Standard delivery typically takes 3–5 business days. Orders delayed beyond their expected delivery date require investigation.,true
+KB002,refund,Refund review,Refund requests must be reviewed by human support.,true
+KB003,return,Return review,Contact human support to confirm return eligibility.,true
+KB004,cancellation,Cancellation review,Cancellation requests require human support review.,true
+KB005,product,Product questions,Contact support for product-specific availability and sizing information.,true
+KB006,payment,Payment safety,Do not send payment card details by email.,true
+KB007,general,Business hours,Customer support operates from 9 AM to 6 PM.,true
+KB010,general,Customer privacy,Order information must not be disclosed without customer identity verification.,true
+KB012,general,Escalation policy,Unresolved complaints and cases requiring exceptions must be reviewed by human support.,true
+KB099,general,Inactive test policy,INACTIVE TEST POLICY — must not be used.,false
